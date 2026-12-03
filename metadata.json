@@ -1,0 +1,6 @@
+{
+  "name": "Vivekanand Vidhyasagar Middle School",
+  "description": "Official website for Vivekanand Vidhyasagar Middle School in Nalchha, District Dhar (M.P.) — Kindergarten to Class VIII, MP Board affiliated with CBSE methodology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
